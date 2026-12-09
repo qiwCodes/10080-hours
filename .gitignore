@@ -1,0 +1,11 @@
+node_modules
+dist
+.DS_Store
+*.log
+*.tsbuildinfo
+.env*
+
+# Raw photos and videos. The app uses the files in public/media/.
+/*.jpeg
+/*.mp4
+/no use/
